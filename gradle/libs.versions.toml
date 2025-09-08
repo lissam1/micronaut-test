@@ -2,7 +2,7 @@
 managed-assertj = "3.27.4"
 managed-hamcrest = "3.0"
 managed-mockito = "5.18.0"
-managed-mockk = "1.13.17"
+managed-mockk = "1.14.5"
 managed-junit = "5.12.2"
 managed-junit-platform = "1.12.2"
 managed-rest-assured = "5.5.6"
